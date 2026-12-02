@@ -132,7 +132,8 @@ function main() {
     for (const e of errors) console.error(`  ${e}`)
     process.exit(1)
   }
-  console.log(`valid ${file} (${doc.answers.length} answers)`)
+  const n = doc.answers.length
+  console.log(`valid ${file} (${n} ${n === 1 ? 'answer' : 'answers'})`)
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) main()
