@@ -1,0 +1,13 @@
+{
+  "trust_profile_version": "0.1",
+  "generated_at": "2026-11-27T09:00:00Z",
+  "vendor": { "name": "Example Co", "url": "https://example.com" },
+  "answers": [
+    {
+      "key_code": "data.data.encryption",
+      "question": "Describe your data encryption at rest strategy.",
+      "assurance": "asserted",
+      "last_reviewed_at": "2026-11-12T16:20:00Z"
+    }
+  ]
+}

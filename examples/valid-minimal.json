@@ -1,0 +1,15 @@
+{
+  "trust_profile_version": "0.1",
+  "generated_at": "2026-11-27T09:00:00Z",
+  "vendor": { "name": "Example Co", "url": "https://example.com" },
+  "answers": [
+    {
+      "key_code": "data.data.encryption",
+      "question": "Describe your data encryption at rest strategy.",
+      "text": "Yes. Customer data in our primary database and object storage is encrypted at rest with AES-256 using keys managed by our cloud provider's key management service.",
+      "assurance": "asserted",
+      "last_reviewed_at": "2026-11-12T16:20:00Z",
+      "evidence": [{ "title": "Example Co SOC 2 Type II report 2026" }]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "open-trust-profile",
+  "version": "0.1.0",
+  "description": "Draft proposal for a /.well-known/trust-profile.json file: public vendor security facts as JSON.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "generate": "node tools/generate.mjs"
+  }
+}

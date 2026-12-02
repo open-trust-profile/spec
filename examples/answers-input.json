@@ -1,0 +1,48 @@
+{
+  "answers": [
+    {
+      "key_code": "access.sso",
+      "question": "Do staff sign in with single sign-on and multi-factor authentication?",
+      "text": "Yes. Staff sign in with single sign-on and multi-factor authentication.",
+      "approved": true,
+      "sensitivity": "public",
+      "permitted_reuse": "unrestricted",
+      "last_reviewed_at": "2026-11-20T15:00:00Z"
+    },
+    {
+      "key_code": "data.encryption",
+      "question": "Is customer data encrypted at rest?",
+      "text": "Yes. Customer data is encrypted at rest.",
+      "approved": true,
+      "sensitivity": "public",
+      "permitted_reuse": "unrestricted",
+      "last_reviewed_at": "2026-11-12T16:20:00Z",
+      "evidence": ["Example Co SOC 2 Type II report 2026"]
+    },
+    {
+      "key_code": "data.backup",
+      "question": "Are backups tested?",
+      "text": "Yes, but restores have not been tested for every system.",
+      "approved": true,
+      "sensitivity": "public",
+      "permitted_reuse": "unrestricted",
+      "caveats": "Restore tests do not cover every system yet."
+    },
+    {
+      "key_code": "vuln.patching",
+      "question": "What are your patch deadlines for critical vulnerabilities?",
+      "text": "Critical patches are applied within a set window.",
+      "approved": true,
+      "sensitivity": "public",
+      "permitted_reuse": "unrestricted"
+    },
+    {
+      "key_code": "hr.screening",
+      "question": "Do you screen employees?",
+      "text": "Yes.",
+      "approved": false,
+      "sensitivity": "public",
+      "permitted_reuse": "unrestricted"
+    }
+  ]
+}
